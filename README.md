@@ -320,21 +320,6 @@ psql "$env:DATABASE_URL" -c "\dt"
 
 Verify that registering a user and creating a task through the application results in records being stored in PostgreSQL.
 
-## 🎥 Project Demonstration
-
-The demo video should demonstrate:
-
-1. Opening the live TaskFlow application.
-2. Registering a new user and logging in.
-3. Creating a new task.
-4. Updating task status and priority.
-5. Editing and deleting tasks.
-6. Viewing dashboard statistics.
-7. Opening PostgreSQL using pgAdmin or psql.
-8. Showing the corresponding records in the database.
-9. Refreshing the application to demonstrate persistent data.
-
-**Demo Video:** Add your YouTube or Google Drive video link here.
 
 ## 🔐 Security Practices
 
