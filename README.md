@@ -13,7 +13,8 @@ The project demonstrates how a full-stack application can use PostgreSQL to mana
 - **Frontend:** https://taskflow-1-66p7.onrender.com/
 - **Backend API:** https://taskflow-ghkl.onrender.com/api
 - **GitHub Repository:** https://github.com/yashwantvadlakonda/TaskFlow
-- **Demo Video:**(https://youtu.be/i9tUO52dp4w)
+- **Demo Video:**https://youtu.be/i9tUO52dp4w
+- **PostgreSQL & pgAdmin Demonstration:**https://youtu.be/AG1xvGTxz3w
 
 ## 📌 Problem Statement
 
